@@ -26,5 +26,15 @@ pipeline{
                 '''
             }
         }
+
+        stage('Test'){
+            steps{
+                sh '''
+                    echo "Running tests"
+                    chmod 777 sample.sh
+                    ./sample.sh
+                '''
+            }
+        }
     }
 }
