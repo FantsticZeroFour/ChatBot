@@ -6,8 +6,8 @@ pipeline{
             steps{
                 sh '''
                     echo "Checking out the code from the repository"
-                '''
-            }
+         
+            
         }
 
         stage('Build'){
