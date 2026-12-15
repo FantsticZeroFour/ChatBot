@@ -1,6 +1,6 @@
 pipeline{
     agent {
-        label 'DONOT'
+        label 'dev'
     }
 
     stages{
