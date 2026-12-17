@@ -1,0 +1,11 @@
+name: Hello Biryani
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello Biryani!"
+
+      - name: Say Goodbye
+        run: echo "Goodbye Biryani!"

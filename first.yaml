@@ -1,0 +1,29 @@
+Fruit: Apple
+Vegetable: Carrot
+Drink: Oldmonk
+
+
+# Array / List
+
+Fruits:
+  - Apple
+  - Banana
+  - Orange
+
+
+
+# Dictionary / Map
+
+Drinks:
+  Name: Oldmonk
+  Type: Rum
+  AlcoholContent: 42.8%
+
+Vegetables:
+  Name: Carrot
+  Type: Root Vegetable
+  Color: Orange
+
+  Name: Broccoli
+  Type: Cruciferous Vegetable 
+  Color: Green
