@@ -4,7 +4,7 @@ name: My first github action
 # Events that trigger the workflow
 on:
   push:
-    branches: [ main ]
+    branches: [ main,dev ]
 
 jobs:
   test:
