@@ -1,17 +1,17 @@
-name: Hello Biryani
+name: Hello Biryani # This is a sample workflow to demonstrate GitHub Actions.
 
-on:
-  # push:
+on: # events that trigger the workflow
+  # push: #run on push events to the main branch
   #   branches:
   #     - main
- workflow_dispatch:
- 
-jobs:
+ workflow_dispatch: # allows you to manually trigger the workflow from the Actions tab in your repository.
+
+jobs: # kind of stages concept in jenkins
   welcome:
-    runs-on: ubuntu-latest
-    steps:
+    runs-on: ubuntu-latest # runner 
+    steps: # execution order of steps
       - name: Say Hello
-        run: echo "Hello Biryani!"
+        run: echo "Hello Biryani!" #execute shell command to print Hello Biryani
 
       - name: Say Goodbye
-        run: echo "Goodbye Biryani!"
+        run: echo "Goodbye Biryani!" #execute shell command to print Goodbye Biryani
