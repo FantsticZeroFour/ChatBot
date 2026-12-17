@@ -1,7 +1,5 @@
 pipeline{
-    agent {
-        label 'DONOT'
-    }
+    agent any
 
     stages{
         stage('Checkout'){
