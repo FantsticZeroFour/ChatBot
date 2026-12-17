@@ -1,10 +1,11 @@
 name: Hello Biryani
 
 on:
-  push:
-    branches:
-      - main
-
+  # push:
+  #   branches:
+  #     - main
+ workflow_dispatch:
+ 
 jobs:
   welcome:
     runs-on: ubuntu-latest
